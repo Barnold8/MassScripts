@@ -84,6 +84,4 @@ if [ "$#" -gt 0 ]; then # parse user argument for custom implementations accordi
 	fi
 	else
 		echo "Error: couldnt find path \"$1\""
-
-	echo "tf"
 fi 
