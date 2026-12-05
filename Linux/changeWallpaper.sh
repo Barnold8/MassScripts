@@ -50,7 +50,7 @@ if [ "$#" -gt 0 ]; then # parse user argument for custom implementations accordi
 		
 		user_arg=$(echo $2 | tr '[:upper:]' '[:lower:]') 
 		
-		if [ $# -gt 1 ]; then
+		if [ $# -gt 1 ]; then ## THIS IS FOR DESKTOP SHELL
 			case $user_arg in
 				
 				'noctalia')
@@ -68,7 +68,7 @@ if [ "$#" -gt 0 ]; then # parse user argument for custom implementations accordi
 					echo "$user_arg is not a known desktop environment/window manager. Please add the implementation to the case branches."
 					;;
 			esac
-		else
+		else # THIS IS FOR DESKTOP ENVIRONMENTS
 			DE=$(echo "$XDG_CURRENT_DESKTOP" | tr '[:upper:]' '[:lower:]')
 
 			case $DE in
