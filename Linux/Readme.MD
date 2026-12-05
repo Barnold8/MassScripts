@@ -5,10 +5,9 @@ This readme is to explain the scripts and their usages.
 
 # /CronSpecific
 
-##
+## nightLight.sh
 
-##
-
+This uses wlsunset to change the brightness and warmness of the screen. This is tied to [cron](https://en.wikipedia.org/wiki/Cron) so it can work like windows nightlight
 # audioChanger.sh
 
 This script is used in [insert the keybind file later] to allow the user to change the audio device with a keybind. However, the devices need to be in the script itself. First in the variable assignment and second in the "if" statement. 
